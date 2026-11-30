@@ -1,9 +1,9 @@
-# Hi, I am Your Name!
+# Hi, I am Sadhna Godara!
 
 ## About Me
 - B.Sc. DS Student at K.R. Mangalam University, Gurugram (Batch 2024–28)
 - Currently learning: Linux shell scripting, Git/GitHub workflows, and Python
-- Interested in: Data Science
+- Interested in: Data Science and web development
 
 ## Technical Skills
 
