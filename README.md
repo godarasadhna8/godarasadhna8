@@ -17,6 +17,18 @@
 - CSE103 Lab — LAB 3
 - Git workflows, API interaction, and Markdown documentation
 
+### DeveloperPortfolio
+
+A professional portfolio repository demonstrating:
+
+- Linux Commands & System Documentation
+- Shell Scripting & Automation
+- GitHub Workflows
+- REST API Interaction using curl and jq
+- GitHub Pages Portfolio Website
+
+🔗 Repository: https://github.com/godarasadhna8/DeveloperPortfolio
+
 ## Currently Working On
 - Semester 1 lab projects and building daily problem-solving habits
 
